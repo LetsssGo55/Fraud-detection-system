@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Data files (large and shouldn't be distributed)
+data/raw/
+data/processed/
+
+# Trained models (large binaries — can be rebuilt)
+models/*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables (if you have any)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
