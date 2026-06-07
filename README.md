@@ -1,4 +1,4 @@
-# 🛡️ Real‑Time Credit Card Fraud Detection System
+# Real‑Time Credit Card Fraud Detection System
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-green)](https://fastapi.tiangolo.com/)
@@ -11,7 +11,7 @@ Built with cybersecurity principles in mind – from anomaly detection to incide
 
 ---
 
-## 🧠 What This System Does
+## What This System Does
 
 1. **Profiles every cardholder** (typical spending amount, location radius, frequented merchant categories, transaction frequency).
 2. **Scores each new transaction** for:
@@ -29,7 +29,7 @@ Built with cybersecurity principles in mind – from anomaly detection to incide
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```text
 Incoming Transaction
@@ -46,7 +46,7 @@ Incoming Transaction
 ```
 ---
 
-## 📦 Project Structure
+## Project Structure
 
 ```text
 fraud-detection-system/
@@ -80,7 +80,7 @@ fraud-detection-system/
 ```
 ---
 
-## ⚡ Quick Start
+## Quick Start
 
 ### 1. Clone & set up environment
 ```bash
@@ -128,7 +128,7 @@ Dashboard at `http://localhost:8501` shows the pending backlog queue.
 
 ---
 
-## 🔍 How to Test with Swagger
+## How to Test with Swagger
 
 1. Go to `http://127.0.0.1:8000/docs`
 2. Click **POST /analyze-transaction** → **Try it out**
@@ -175,7 +175,7 @@ Dashboard at `http://localhost:8501` shows the pending backlog queue.
 
 Execute the request. You should receive a high risk score and `"held": true`.
 
-## 📸 Screenshots
+## Screenshots
 
 ### Transaction Analysis API
 
@@ -189,7 +189,7 @@ Execute the request. You should receive a high risk score and `"held": true`.
 
 ![Dashboard](screenshot/dashboard.png)
 
-## 📊 Model Performance
+## Model Performance
 
 Results from an initial training run on the enriched dataset.
 
@@ -204,7 +204,7 @@ Results from an initial training run on the enriched dataset.
 
 The dataset is highly imbalanced (~0.17% fraudulent transactions). Therefore, Precision, Recall, F1-Score, and ROC-AUC provide a more meaningful evaluation of fraud detection performance than accuracy alone.
 
-## 🔐 Cybersecurity Considerations
+## Cybersecurity Considerations
 
 - **Input validation** – Pydantic schemas enforce strict typing and input validation.
 - **Adversarial robustness** – Ensemble learning reduces dependence on a single model and improves resilience against evasion attempts.
@@ -215,7 +215,7 @@ The dataset is highly imbalanced (~0.17% fraudulent transactions). Therefore, Pr
 
 ---
 
-## 🐳 Docker
+## Docker
 
 Run the complete system using Docker:
 
@@ -230,7 +230,7 @@ This launches:
 
 ---
 
-## 📝 Future Improvements
+## Future Improvements
 
 - Replace mock alerts with Twilio or SendGrid integration
 - Persistent transaction queue using Redis
@@ -247,13 +247,13 @@ This launches:
 - High-risk transactions were automatically routed to the backlog queue for verification.
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
 
 ---
 
-## 👤 Author
+## Author
 
 **Lalit Kumar Singh**
 
